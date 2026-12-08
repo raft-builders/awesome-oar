@@ -25,6 +25,7 @@
 - [tmux-agent-deck](https://github.com/RayzPub/tmux-agent-deck) ⭐ 7 - Web terminal control deck for tmux sessions running Claude Code, Antigravity or Codex (Chinese).
 - [raft-lite](https://github.com/khalildai/raft-lite) ⭐ 0 - Local multi-agent workspace in a single Node.js process with SQLite, running the coding agents already on your machine through OAR.
 - [Kanso](https://kanso.botiverse.build/) - Disk usage analysis and cleanup for Mac, where fixed rules and a coding agent scan together and only what you confirm is deleted.
+- [SIDERA](https://github.com/Aitejiu/SIDERA) - Local workspace for many isolated agent roles that share the AI CLIs already on your Mac or Linux machine, running them through OAR (Chinese).
 
 ## Agents and bridges
 
