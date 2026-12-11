@@ -25,6 +25,8 @@
 - [tmux-agent-deck](https://github.com/RayzPub/tmux-agent-deck) ⭐ 7 - Web terminal control deck for tmux sessions running Claude Code, Antigravity or Codex (Chinese).
 - [SIDERA](https://github.com/Aitejiu/SIDERA) ⭐ 1 - Local workspace for many isolated agent roles that share the AI CLIs already on your Mac or Linux machine, running them through OAR (Chinese).
 - [raft-lite](https://github.com/khalildai/raft-lite) ⭐ 0 - Local multi-agent workspace in a single Node.js process with SQLite, running the coding agents already on your machine through OAR.
+- [Pier](https://github.com/rubycatco/pier-public) - Self-hosted workspace where people and coding agents share channels, Tasks and Docs, with a daemon that runs the agents through OAR.
+- [RaftLocal](https://github.com/zach-2077/raft_local) - Local single-user macOS desktop workspace for channels, tasks and artifacts with your coding agent CLIs, running them through OAR.
 - [Kanso](https://kanso.botiverse.build/) - Disk usage analysis and cleanup for Mac, where fixed rules and a coding agent scan together and only what you confirm is deleted.
 
 ## Agents and bridges
