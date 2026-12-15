@@ -38,6 +38,7 @@
 - [loom](https://github.com/sun-rs/loom) ⭐ 0 - Resident daemon per project that organises local agent sessions, with headless ones started through OAR (Chinese).
 - [open-autoresearch](https://github.com/wangwu-30/open-autoresearch) ⭐ 0 - Git-native research framework where friends pool their own model quotas, with workers that can run agents through OAR.
 - [sandboxed-agent-builder](https://github.com/AkaraChen/sandboxed-agent-builder) - Service that builds Docker images of runnable agents driven by OAR, with build state, logs and retries (Chinese).
+- [tally](https://github.com/mouriya-s-lab/tally) - GitHub issue-to-pull-request workflow with skills, a contract-checking CLI and a daemon that dispatches issues to agents, running Antigravity through OAR (Chinese).
 - [`@rien7/agent-center-host`](https://www.npmjs.com/package/@rien7/agent-center-host) - Agent host for Agent Center that claims queued turns and answers them through an OAR runtime.
 
 ## Plugins and integrations
