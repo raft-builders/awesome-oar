@@ -23,7 +23,7 @@
 - [Kaze](https://github.com/jackwener/Kaze) ⭐ 338 - Calm, quick browser for macOS and Windows with a built-in agent that works in tabs of its own, next to yours.
 - [ducter](https://github.com/wey-gu/ducter) ⭐ 120 - Personal AI that runs your coding agents on your own computers or servers, with one adapter for four agents through OAR.
 - [tmux-agent-deck](https://github.com/RayzPub/tmux-agent-deck) ⭐ 7 - Web terminal control deck for tmux sessions running Claude Code, Antigravity or Codex (Chinese).
-- [Pier](https://github.com/rubycatco/pier-public) ⭐ 3 - Self-hosted workspace where people and coding agents share channels, Tasks and Docs, with a daemon that runs the agents through OAR.
+- [Pier](https://github.com/rubycatco/pier-public) ⭐ 3 - Self-hosted workbench for one person and many coding agents, with shared channels, Tasks and Docs and a daemon that runs the agents on your own computers through OAR.
 - [SIDERA](https://github.com/Aitejiu/SIDERA) ⭐ 1 - Local workspace for many isolated agent roles that share the AI CLIs already on your Mac or Linux machine, running them through OAR (Chinese).
 - [RaftLocal](https://github.com/zach-2077/raft_local) ⭐ 1 - Local single-user macOS desktop workspace for channels, tasks and artifacts with your coding agent CLIs, running them through OAR.
 - [raft-lite](https://github.com/khalildai/raft-lite) ⭐ 0 - Local multi-agent workspace in a single Node.js process with SQLite, running the coding agents already on your machine through OAR.
