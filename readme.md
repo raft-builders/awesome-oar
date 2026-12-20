@@ -15,6 +15,7 @@
 - [oar](https://github.com/botiverse/oar) ⭐ 905 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [`@botiverse/oar`](https://www.npmjs.com/package/@botiverse/oar) - The library: sessions, events, control, host tools and subagents across every runtime.
 - [`@botiverse/oar-cli`](https://www.npmjs.com/package/@botiverse/oar-cli) - The `oar` CLI to install, sign in, check usage and models, and run turns against any runtime.
+- [oar-rs](https://github.com/botiverse/oar-rs) - Rust SDK and `oar` CLI for OAR, no Node.js required.
 
 ## Apps and workspaces
 
