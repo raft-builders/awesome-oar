@@ -29,6 +29,7 @@
 - [RaftLocal](https://github.com/zach-2077/raft_local) ⭐ 1 - Local single-user macOS desktop workspace for channels, tasks and artifacts with your coding agent CLIs, running them through OAR.
 - [raft-lite](https://github.com/khalildai/raft-lite) ⭐ 0 - Local multi-agent workspace in a single Node.js process with SQLite, running the coding agents already on your machine through OAR.
 - [oar-tui](https://github.com/jiengup/oar-tui) ⭐ 0 - Terminal interface for running Codex and Antigravity sessions through OAR, with approvals, model switching and session resume.
+- [Cairn](https://github.com/cairn-workspace/cairn) - Personal workspace where one coordinator delegates tasks to coding agents on your Mac, Windows or Linux machines, running them through OAR, with memory and approval gates.
 - [Kanso](https://kanso.botiverse.build/) - Disk usage analysis and cleanup for Mac, where fixed rules and a coding agent scan together and only what you confirm is deleted.
 
 ## Agents and bridges
