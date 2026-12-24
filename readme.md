@@ -41,6 +41,7 @@
 - [relaydeck](https://github.com/x6nux-oss/relaydeck) ⭐ 0 - Always-on super agent that takes requests from code hosts and chat tools and runs each in its own OAR session (Chinese).
 - [loom](https://github.com/sun-rs/loom) ⭐ 0 - Resident daemon per project that organises local agent sessions, with headless ones started through OAR (Chinese).
 - [open-autoresearch](https://github.com/wangwu-30/open-autoresearch) ⭐ 0 - Git-native research framework where friends pool their own model quotas, with workers that can run agents through OAR.
+- [aichat-plugins](https://github.com/hua0424/aichat-plugins) - Host process that connects many bots to a HuLa chat server and runs each one through OAR (Chinese).
 - [sandboxed-agent-builder](https://github.com/AkaraChen/sandboxed-agent-builder) - Service that builds Docker images of runnable agents driven by OAR, with build state, logs and retries (Chinese).
 - [`@rien7/agent-center-host`](https://www.npmjs.com/package/@rien7/agent-center-host) - Agent host for Agent Center that claims queued turns and answers them through an OAR runtime.
 
