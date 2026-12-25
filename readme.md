@@ -12,24 +12,24 @@
 
 ## Official
 
-- [oar](https://github.com/botiverse/oar) ⭐ 923 - Open Agent Runtime: one programming interface for all agent harnesses.
-- [oar-rs](https://github.com/botiverse/oar-rs) ⭐ 20 - Rust SDK and `oar` CLI for OAR, no Node.js required.
+- [oar](https://github.com/botiverse/oar) ⭐ 925 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar-rs](https://github.com/botiverse/oar-rs) ⭐ 21 - Rust SDK and `oar` CLI for OAR, no Node.js required.
 - [`@botiverse/oar`](https://www.npmjs.com/package/@botiverse/oar) - The library: sessions, events, control, host tools and subagents across every runtime.
 - [`@botiverse/oar-cli`](https://www.npmjs.com/package/@botiverse/oar-cli) - The `oar` CLI to install, sign in, check usage and models, and run turns against any runtime.
 
 ## Apps and workspaces
 
 - [raft-source](https://github.com/botiverse/raft-source) ⭐ 884 - Source of [Raft](https://raft.build), the workspace for humans and agents, whose daemon runs agent runtimes through OAR.
-- [eta](https://github.com/0xfe-project/eta) ⭐ 619 - Open-source workbench for always-on agents on your own machines, with external runtimes through OAR.
-- [Kaze](https://github.com/jackwener/Kaze) ⭐ 438 - Calm, quick browser for macOS and Windows with a built-in agent that works in tabs of its own, next to yours.
+- [eta](https://github.com/0xfe-project/eta) ⭐ 649 - Open-source workbench for always-on agents on your own machines, with external runtimes through OAR.
+- [Kaze](https://github.com/jackwener/Kaze) ⭐ 441 - Calm, quick browser for macOS and Windows with a built-in agent that works in tabs of its own, next to yours.
 - [ducter](https://github.com/wey-gu/ducter) ⭐ 121 - Personal AI that runs your coding agents on your own computers or servers, with one adapter for four agents through OAR.
 - [tmux-agent-deck](https://github.com/RayzPub/tmux-agent-deck) ⭐ 7 - Web terminal control deck for tmux sessions running Claude Code, Antigravity or Codex (Chinese).
+- [Cairn](https://github.com/cairn-workspace/cairn) ⭐ 7 - Personal workspace where one coordinator delegates tasks to coding agents on your Mac, Windows or Linux machines, running them through OAR, with memory and approval gates.
 - [Pier](https://github.com/rubycatco/pier-public) ⭐ 4 - Self-hosted workbench for one person and many coding agents, with shared channels, Tasks and Docs and a daemon that runs the agents on your own computers through OAR.
 - [SIDERA](https://github.com/Aitejiu/SIDERA) ⭐ 1 - Local workspace for many isolated agent roles that share the AI CLIs already on your Mac or Linux machine, running them through OAR (Chinese).
 - [RaftLocal](https://github.com/zach-2077/raft_local) ⭐ 1 - Local single-user macOS desktop workspace for channels, tasks and artifacts with your coding agent CLIs, running them through OAR.
 - [raft-lite](https://github.com/khalildai/raft-lite) ⭐ 0 - Local multi-agent workspace in a single Node.js process with SQLite, running the coding agents already on your machine through OAR.
 - [oar-tui](https://github.com/jiengup/oar-tui) ⭐ 0 - Terminal interface for running Codex and Antigravity sessions through OAR, with approvals, model switching and session resume.
-- [Cairn](https://github.com/cairn-workspace/cairn) - Personal workspace where one coordinator delegates tasks to coding agents on your Mac, Windows or Linux machines, running them through OAR, with memory and approval gates.
 - [Kanso](https://kanso.botiverse.build/) - Disk usage analysis and cleanup for Mac, where fixed rules and a coding agent scan together and only what you confirm is deleted.
 
 ## Agents and bridges
@@ -41,14 +41,14 @@
 - [relaydeck](https://github.com/x6nux-oss/relaydeck) ⭐ 0 - Always-on super agent that takes requests from code hosts and chat tools and runs each in its own OAR session (Chinese).
 - [loom](https://github.com/sun-rs/loom) ⭐ 0 - Resident daemon per project that organises local agent sessions, with headless ones started through OAR (Chinese).
 - [open-autoresearch](https://github.com/wangwu-30/open-autoresearch) ⭐ 0 - Git-native research framework where friends pool their own model quotas, with workers that can run agents through OAR.
-- [aichat-plugins](https://github.com/hua0424/aichat-plugins) - Host process that connects many bots to a HuLa chat server and runs each one through OAR (Chinese).
+- [aichat-plugins](https://github.com/hua0424/aichat-plugins) ⭐ 0 - Host process that connects many bots to a HuLa chat server and runs each one through OAR (Chinese).
 - [sandboxed-agent-builder](https://github.com/AkaraChen/sandboxed-agent-builder) - Service that builds Docker images of runnable agents driven by OAR, with build state, logs and retries (Chinese).
 - [`@rien7/agent-center-host`](https://www.npmjs.com/package/@rien7/agent-center-host) - Agent host for Agent Center that claims queued turns and answers them through an OAR runtime.
 
 ## Plugins and integrations
 
-- [dudu](https://github.com/weiwenhao/dudu) ⭐ 227 - DeepSeek Harness plugin that runs Claude Code, Codex, Pi and more through OAR, managed with an issue board and phone apps (Chinese and English).
-- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) ⭐ 148 - Agent teams for DeepSeek Harness.
+- [dudu](https://github.com/weiwenhao/dudu) ⭐ 228 - DeepSeek Harness plugin that runs Claude Code, Codex, Pi and more through OAR, managed with an issue board and phone apps (Chinese and English).
+- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) ⭐ 149 - Agent teams for DeepSeek Harness.
 - [dsh-orchestration](https://github.com/myth929/dsh-roles) ⭐ 4 - DeepSeek Harness plugin for role-layered subagents, with per-role model and OAR runtime routing.
 - [dsh-engine-switch](https://github.com/Goodfun-Studio/dsh-engine-switch) ⭐ 0 - DeepSeek Harness plugin that hands the main session to another agent runtime, such as Pi, through OAR (Chinese).
 - [DSH-Subagent-OAR-AGY](https://github.com/jiezhengj/DSH-Subagent-OAR-AGY) - Unofficial DeepSeek Harness plugin that delegates tasks to the local Antigravity CLI with the OAR tool shape.
