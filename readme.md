@@ -44,6 +44,7 @@
 - [aichat-plugins](https://github.com/hua0424/aichat-plugins) ⭐ 0 - Host process that connects many bots to a HuLa chat server and runs each one through OAR (Chinese).
 - [sandboxed-agent-builder](https://github.com/AkaraChen/sandboxed-agent-builder) - Service that builds Docker images of runnable agents driven by OAR, with build state, logs and retries (Chinese).
 - [`@rien7/agent-center-host`](https://www.npmjs.com/package/@rien7/agent-center-host) - Agent host for Agent Center that claims queued turns and answers them through an OAR runtime.
+- [rien7/agent](https://github.com/rien7/agent) - TypeScript building blocks for long-lived LLM agents, such as inbox, context, tools and memory, with OAR as one of its runtime adapters.
 
 ## Plugins and integrations
 
