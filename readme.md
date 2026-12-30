@@ -12,16 +12,16 @@
 
 ## Official
 
-- [oar](https://github.com/botiverse/oar) ⭐ 936 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 940 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [oar-rs](https://github.com/botiverse/oar-rs) ⭐ 22 - Rust SDK and `oar` CLI for OAR, no Node.js required.
 - [`@botiverse/oar`](https://www.npmjs.com/package/@botiverse/oar) - The library: sessions, events, control, host tools and subagents across every runtime.
 - [`@botiverse/oar-cli`](https://www.npmjs.com/package/@botiverse/oar-cli) - The `oar` CLI to install, sign in, check usage and models, and run turns against any runtime.
 
 ## Apps and workspaces
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 894 - Source of [Raft](https://raft.build), the workspace for humans and agents, whose daemon runs agent runtimes through OAR.
-- [eta](https://github.com/0xfe-project/eta) ⭐ 689 - Open-source workbench for always-on agents on your own machines, with external runtimes through OAR.
-- [Kaze](https://github.com/jackwener/Kaze) ⭐ 447 - Calm, quick browser for macOS and Windows with a built-in agent that works in tabs of its own, next to yours.
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 897 - Source of [Raft](https://raft.build), the workspace for humans and agents, whose daemon runs agent runtimes through OAR.
+- [eta](https://github.com/0xfe-project/eta) ⭐ 704 - Open-source workbench for always-on agents on your own machines, with external runtimes through OAR.
+- [Kaze](https://github.com/jackwener/Kaze) ⭐ 446 - Calm, quick browser for macOS and Windows with a built-in agent that works in tabs of its own, next to yours.
 - [ducter](https://github.com/wey-gu/ducter) ⭐ 137 - Personal AI that runs your coding agents on your own computers or servers, with one adapter for four agents through OAR.
 - [tmux-agent-deck](https://github.com/RayzPub/tmux-agent-deck) ⭐ 7 - Web terminal control deck for tmux sessions running Claude Code, Antigravity or Codex (Chinese).
 - [Cairn](https://github.com/cairn-workspace/cairn) ⭐ 7 - Personal workspace where one coordinator delegates tasks to coding agents on your Mac, Windows or Linux machines, running them through OAR, with memory and approval gates.
@@ -36,6 +36,7 @@
 
 - [repo-harness](https://github.com/aimpact-inc/repo-harness) ⭐ 437 - CLI, hooks and skills that let Claude, Codex and Pi turn a GitHub issue into a reviewable pull request.
 - [tally](https://github.com/mouriya-s-lab/tally) ⭐ 2 - GitHub issue-to-pull-request workflow with skills, a contract-checking CLI and a daemon that dispatches issues to agents, running Antigravity through OAR (Chinese).
+- [rien7/agent](https://github.com/rien7/agent) ⭐ 1 - TypeScript building blocks for long-lived LLM agents, such as inbox, context, tools and memory, with OAR as one of its runtime adapters.
 - [agent-bridge](https://github.com/zhoukuncheng/agent-bridge) ⭐ 0 - Self-hosted Slack and Telegram bridge for local coding agents, with OAR as a native runtime adapter.
 - [call-cli](https://github.com/Loveacup/call-cli) ⭐ 0 - Delegate work from one coding CLI to others (OMP, Codex, Pi, AGY) locally or over SSH, with an experimental OAR backend.
 - [relaydeck](https://github.com/x6nux-oss/relaydeck) ⭐ 0 - Always-on super agent that takes requests from code hosts and chat tools and runs each in its own OAR session (Chinese).
@@ -44,12 +45,11 @@
 - [aichat-plugins](https://github.com/hua0424/aichat-plugins) ⭐ 0 - Host process that connects many bots to a HuLa chat server and runs each one through OAR (Chinese).
 - [sandboxed-agent-builder](https://github.com/AkaraChen/sandboxed-agent-builder) - Service that builds Docker images of runnable agents driven by OAR, with build state, logs and retries (Chinese).
 - [`@rien7/agent-center-host`](https://www.npmjs.com/package/@rien7/agent-center-host) - Agent host for Agent Center that claims queued turns and answers them through an OAR runtime.
-- [rien7/agent](https://github.com/rien7/agent) - TypeScript building blocks for long-lived LLM agents, such as inbox, context, tools and memory, with OAR as one of its runtime adapters.
 
 ## Plugins and integrations
 
-- [dudu](https://github.com/weiwenhao/dudu) ⭐ 232 - DeepSeek Harness plugin that runs Claude Code, Codex, Pi and more through OAR, managed with an issue board and phone apps (Chinese and English).
-- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) ⭐ 154 - Agent teams for DeepSeek Harness.
+- [dudu](https://github.com/weiwenhao/dudu) ⭐ 233 - DeepSeek Harness plugin that runs Claude Code, Codex, Pi and more through OAR, managed with an issue board and phone apps (Chinese and English).
+- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) ⭐ 155 - Agent teams for DeepSeek Harness.
 - [dsh-orchestration](https://github.com/myth929/dsh-roles) ⭐ 4 - DeepSeek Harness plugin for role-layered subagents, with per-role model and OAR runtime routing.
 - [dsh-engine-switch](https://github.com/Goodfun-Studio/dsh-engine-switch) ⭐ 0 - DeepSeek Harness plugin that hands the main session to another agent runtime, such as Pi, through OAR (Chinese).
 - [DSH-Subagent-OAR-AGY](https://github.com/jiezhengj/DSH-Subagent-OAR-AGY) - Unofficial DeepSeek Harness plugin that delegates tasks to the local Antigravity CLI with the OAR tool shape.
