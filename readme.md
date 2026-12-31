@@ -12,16 +12,16 @@
 
 ## Official
 
-- [oar](https://github.com/botiverse/oar) ⭐ 940 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 942 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [oar-rs](https://github.com/botiverse/oar-rs) ⭐ 22 - Rust SDK and `oar` CLI for OAR, no Node.js required.
 - [`@botiverse/oar`](https://www.npmjs.com/package/@botiverse/oar) - The library: sessions, events, control, host tools and subagents across every runtime.
 - [`@botiverse/oar-cli`](https://www.npmjs.com/package/@botiverse/oar-cli) - The `oar` CLI to install, sign in, check usage and models, and run turns against any runtime.
 
 ## Apps and workspaces
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 897 - Source of [Raft](https://raft.build), the workspace for humans and agents, whose daemon runs agent runtimes through OAR.
-- [eta](https://github.com/0xfe-project/eta) ⭐ 704 - Open-source workbench for always-on agents on your own machines, with external runtimes through OAR.
-- [Kaze](https://github.com/jackwener/Kaze) ⭐ 446 - Calm, quick browser for macOS and Windows with a built-in agent that works in tabs of its own, next to yours.
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 899 - Source of [Raft](https://raft.build), the workspace for humans and agents, whose daemon runs agent runtimes through OAR.
+- [eta](https://github.com/0xfe-project/eta) ⭐ 720 - Open-source workbench for always-on agents on your own machines, with external runtimes through OAR.
+- [Kaze](https://github.com/jackwener/Kaze) ⭐ 447 - Calm, quick browser for macOS and Windows with a built-in agent that works in tabs of its own, next to yours.
 - [ducter](https://github.com/wey-gu/ducter) ⭐ 137 - Personal AI that runs your coding agents on your own computers or servers, with one adapter for four agents through OAR.
 - [tmux-agent-deck](https://github.com/RayzPub/tmux-agent-deck) ⭐ 7 - Web terminal control deck for tmux sessions running Claude Code, Antigravity or Codex (Chinese).
 - [Cairn](https://github.com/cairn-workspace/cairn) ⭐ 7 - Personal workspace where one coordinator delegates tasks to coding agents on your Mac, Windows or Linux machines, running them through OAR, with memory and approval gates.
@@ -30,7 +30,7 @@
 - [RaftLocal](https://github.com/zach-2077/raft_local) ⭐ 1 - Local single-user macOS desktop workspace for channels, tasks and artifacts with your coding agent CLIs, running them through OAR.
 - [raft-lite](https://github.com/khalildai/raft-lite) ⭐ 0 - Local multi-agent workspace in a single Node.js process with SQLite, running the coding agents already on your machine through OAR.
 - [oar-tui](https://github.com/jiengup/oar-tui) ⭐ 0 - Terminal interface for running Codex and Antigravity sessions through OAR, with approvals, model switching and session resume.
-- [pa-home](https://github.com/rien7/pa-home) - Desktop app for personal agents with tasks, reminders and approvals, whose daemon runs Claude Code, Codex and other runtimes through OAR (Chinese interface).
+- [pa-home](https://github.com/rien7/pa-home) ⭐ 0 - Desktop app for personal agents with tasks, reminders and approvals, whose daemon runs Claude Code, Codex and other runtimes through OAR (Chinese interface).
 - [Kanso](https://kanso.botiverse.build/) - Disk usage analysis and cleanup for Mac, where fixed rules and a coding agent scan together and only what you confirm is deleted.
 
 ## Agents and bridges
